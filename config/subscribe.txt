@@ -4,11 +4,7 @@
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
 https://raw.githubusercontent.com/q1017673817/iptvz/main/zubo.txt
-https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
-https://raw.githubusercontent.com/sweijun/iptv-api/master/output/ipv4/result.txt
-https://raw.githubusercontent.com/lhf0554/jx/master/output/result.txt
-https://raw.githubusercontent.com/alantang1977/JunTV/refs/heads/main/output/result.txt
-
+https://github.com/yuhong126/iptv/raw/refs/heads/main/wltv.txt
 
 
 [WHITELIST]
