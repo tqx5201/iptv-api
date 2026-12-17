@@ -2,66 +2,121 @@ name: 'Update schedule'
 
 on:
   schedule:
-    - cron: '0 22,10 * * *'
+    - cron: '0 22,10 * * *'   # UTC：每天 10:00、22:00，即北京时间 18:00、次日 06:00
   workflow_dispatch:
-    branches:
-      - master
-      - dev
-      - gd
+
+permissions:
+  contents: write
+
+env:
+  TZ: Asia/Shanghai
+
 jobs:
   push:
     runs-on: ${{ matrix.operating-system }}
     strategy:
       matrix:
         operating-system: [ 'ubuntu-latest' ]
+
     steps:
       - name: Set branch name
         id: vars
-        run: echo "BRANCH_NAME=${{ github.repository_owner == 'Guovin' && 'gd' || 'master' }}" >> $GITHUB_ENV
-      - uses: actions/checkout@v3
+        run: |
+          if [ "${{ github.repository_owner }}" = "Guovin" ]; then
+            echo "BRANCH_NAME=gd" >> "$GITHUB_ENV"
+          else
+            echo "BRANCH_NAME=master" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/checkout@v4
         with:
           ref: ${{ env.BRANCH_NAME }}
+          fetch-depth: 0
+
       - name: Run with setup-python 3.14
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.14'
           update-environment: true
           cache: 'pipenv'
+
       - name: Check open_driver config
         id: check_driver
         run: |
-          echo "OPEN_DRIVER=$(python -c '
+          python -c '
           try:
             from utils.config import config
             open_driver = config.open_driver
-          except:
+          except Exception:
             open_driver = False
-          print(open_driver)')" >> $GITHUB_ENV
+          print(open_driver)
+          ' >> "$GITHUB_ENV"
+
       - name: Set up Chrome
         if: env.OPEN_DRIVER == 'True'
         uses: browser-actions/setup-chrome@latest
         with:
           chrome-version: stable
+
       - name: Download chrome driver
         if: env.OPEN_DRIVER == 'True'
         uses: nanasess/setup-chromedriver@master
+
       - name: Install FFmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
       - name: Install pipenv
         run: pip3 install --user pipenv
-      - name: Install dependecies
-        run: pipenv --python 3.14 && pipenv install --deploy
+
+      - name: Install dependencies
+        run: |
+          pipenv --python 3.14
+          pipenv install --deploy
+
       - name: Install selenium
         if: env.OPEN_DRIVER == 'True'
         run: pipenv install selenium
+
       - name: Update
         run: pipenv run dev
+
       - name: Commit and push if changed
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+
+          echo "===== current branch ====="
+          git branch --show-current
+
+          echo "===== status before add ====="
+          git status --short
+
           git add .
+
+          # 如果 result.txt 需要提交，但被 .gitignore 忽略，
+          # 取消下一行注释，强制添加结果文件
+          # git add -f output/result.txt
+
+          echo "===== staged files ====="
+          git diff --staged --name-only
+          git diff --staged --stat
+
+          echo "===== tracked output files ====="
+          git ls-files output/
+
+          echo "===== ignored check ====="
+          git check-ignore -v \
+            output/result.txt \
+            output/log/speed_test.log \
+            output/log/result.log \
+            output/log/statistic.log || true
+
           if ! git diff --staged --quiet; then
+            echo "===== committing ====="
             git commit -m "Github Action Auto Updated"
-            git push --force
+            git pull --rebase
+            git push
+            echo "===== push finished ====="
+          else
+            echo "===== no staged changes, skip commit/push ====="
           fi
