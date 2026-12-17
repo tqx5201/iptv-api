@@ -3,7 +3,7 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-
+https://raw.githubusercontent.com/q1017673817/iptvz/main/zubo.txt
 https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
 https://raw.githubusercontent.com/sweijun/iptv-api/master/output/ipv4/result.txt
 https://raw.githubusercontent.com/lhf0554/jx/master/output/result.txt
