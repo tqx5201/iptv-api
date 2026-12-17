@@ -8,8 +8,7 @@ https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt
 https://raw.githubusercontent.com/sweijun/iptv-api/master/output/ipv4/result.txt
 https://raw.githubusercontent.com/lhf0554/jx/master/output/result.txt
 https://raw.githubusercontent.com/alantang1977/JunTV/refs/heads/main/output/result.txt
-https://raw.githubusercontent.com/Guovin/iptv-database/refs/heads/master/result.txt
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+
 
 
 [WHITELIST]
