@@ -142,6 +142,7 @@ CONFIG_SCHEMA = {
     "location": ConfigRule(allow_empty=True),
     "isp": ConfigRule(allow_empty=True),
     "logo_url": ConfigRule(allow_empty=True),
+    "subscribe_url_include": ConfigRule(allow_empty=True),
 }
 
 
