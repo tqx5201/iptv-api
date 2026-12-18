@@ -426,3 +426,33 @@
 下一步：在 config/subscribe.txt 添加 txt/m3u 订阅地址，或在 config/local.txt 添加本地频道接口。Docker 用户请确认挂载后的 /iptv-api/config/subscribe.txt 不是空文件。教程：https://github.com/Guovin/iptv-api/blob/master/docs/tutorial.md#添加数据源与更多
 2026-12-18T10:36:28+08:00 INFO    [run=bb46f14a9fb3443b811bb6ede40d0a64 phase=complete event=run.summary] 更新摘要
 2026-12-18T10:36:28+08:00 WARNING [run=bb46f14a9fb3443b811bb6ede40d0a64 phase=complete event=run.finished] 运行完成，但未生成频道数据，请按提示配置或检查数据源。
+2026-12-18T10:40:32+08:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-12 10:24:27)
+2026-12-18T10:40:32+08:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-12-18T10:40:32+08:00 WARNING [phase=prepare event=network.ipv6.unsupported] 当前网络不支持IPv6，别担心，IPv6的结果会被保存下来
+2026-12-18T10:40:33+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 15.61 GB，并发: 测速 8、媒体探测 2、源抓取 8
+2026-12-18T10:40:33+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 2，台标 21
+2026-12-18T10:40:33+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=fetch event=sources.subscribe.summary] 订阅源数量：1，订阅白名单数量：0，停用地址数量：1，有效总数量：1
+2026-12-18T10:40:33+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=fetch event=progress.started] 正在进行获取订阅源  0/1
+2026-12-18T10:40:34+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=fetch event=progress.updated] 正在进行获取订阅源  1/1 (100%)  剩余 0
+2026-12-18T10:40:34+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=fetch event=sources.subscribe.finished] 订阅源: ✅ 有效地址数量：1，⛔ 停用地址数量：0
+2026-12-18T10:40:34+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=fetch event=progress.finished] 正在进行获取订阅源  1/1  未匹配 144
+2026-12-18T10:40:37+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=aggregate event=channels.aggregated] 频道数据聚合完成：1390 个频道，95 个接口（IPv4 95 / IPv6 0）
+2026-12-18T10:40:37+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=speed_test.planned] 总接口数量: 76, 需要进行测速的接口数量: 76
+2026-12-18T10:40:37+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.started] 测速  0/76
+2026-12-18T10:40:42+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  1/76 (1%)  有效 1  失败 0  CCTV兵器科技
+2026-12-18T10:40:49+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  9/76 (11%)  有效 2  失败 7  CCTV高尔夫网球
+2026-12-18T10:40:57+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  16/76 (21%)  有效 3  失败 13  CCTV第一剧场
+2026-12-18T10:41:07+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  24/76 (31%)  有效 7  失败 17  CCTV风云剧场
+2026-12-18T10:41:17+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  32/76 (42%)  有效 11  失败 21  CCTV怀旧剧场
+2026-12-18T10:41:23+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  40/76 (52%)  有效 15  失败 25  CCTV电视指南
+2026-12-18T10:41:31+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  48/76 (63%)  有效 21  失败 27  CHC动作电影
+2026-12-18T10:41:38+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  56/76 (73%)  有效 27  失败 29  CHC影迷电影
+2026-12-18T10:41:46+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  64/76 (84%)  有效 32  失败 32  CCTV世界地理
+2026-12-18T10:41:52+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  72/76 (94%)  有效 37  失败 35  天津影视
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.updated] 测速  76/76 (100%)  有效 40  失败 36  广州影视
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=speed_test.artifacts_written] 测速明细已写入 output/log/speed_test.log，有效结果已写入 output/log/result.log
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=speed_test event=progress.finished] 测速  76/76  有效 40  失败 36
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=output event=output.written] 结果文件生成完成：更新 3 个文件
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=statistics event=statistics.finished] 频道统计完成：测试 76，有效 40
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=complete event=run.summary] 更新摘要
+2026-12-18T10:41:59+08:00 INFO    [run=d091ce684e5f4e6988b611737ae97810 phase=complete event=run.finished] 更新完成！总耗时：01:26

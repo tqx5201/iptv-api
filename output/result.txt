@@ -1,17 +1,53 @@
 🕘️更新时间,#genre#
-2026-12-18 10:36:27,url
+2026-12-18 10:41:59,http://ymz.stkeyu.top:8303/udp/239.253.43.18:5146
 
 央视频道,#genre#
+CCTV兵器科技,http://ymz.stkeyu.top:8303/udp/239.253.43.18:5146
+CCTV高尔夫网球,http://ymz.stkeyu.top:8303/udp/239.253.43.12:5146
+CCTV高尔夫网球,http://iptv.ahhmzn.top:2025/rtp/238.1.79.58:4600
+CCTV女性时尚,http://ymz.stkeyu.top:8303/udp/239.253.43.23:5146
+CCTV女性时尚,http://ymz.stkeyu.top:8303/udp/239.253.43.8:5146
+CCTV风云剧场,http://ymz.stkeyu.top:8303/udp/239.253.43.26:5146
+CCTV风云剧场,http://iptv.ahhmzn.top:2025/rtp/238.1.79.62:4632
+CCTV风云音乐,http://ymz.stkeyu.top:8303/udp/239.253.43.6:5146
+CCTV风云音乐,http://ymz.stkeyu.top:8303/udp/239.253.43.29:5146
+CCTV风云音乐,http://iptv.ahhmzn.top:2025/rtp/238.1.79.64:4648
+CCTV怀旧剧场,http://ymz.stkeyu.top:8303/udp/239.253.43.25:5146
+CCTV文化精品,http://ymz.stkeyu.top:8303/udp/239.253.43.27:5146
+CCTV文化精品,http://ymz.stkeyu.top:8303/udp/239.253.43.13:5146
+CCTV电视指南,http://ymz.stkeyu.top:8303/udp/239.253.43.19:5146
+CCTV电视指南,http://ymz.stkeyu.top:8303/udp/239.253.43.10:5146
+CCTV电视指南,http://iptv.ahhmzn.top:2025/rtp/238.1.79.53:4560
+CCTV卫生健康,http://ymz.stkeyu.top:8303/udp/239.77.0.212:5146
 
 卫视频道,#genre#
+大湾区卫视,http://linlian123.top:4022/udp/239.77.0.215:5146
 
 儿童专享,#genre#
+广东少儿,http://linlian123.top:4022/udp/239.77.0.250:5146
 
 数字电视,#genre#
+CHC家庭影院,http://cloud.sunrisecom.wang:8888/rtp/233.18.204.173:5140
+CHC家庭影院,http://lysj.aylzline.top:8899/rtp/225.1.2.214:11422
+CHC家庭影院,http://iptv.ahhmzn.top:2025/rtp/238.1.79.22:4288
+CHC动作电影,http://cloud.sunrisecom.wang:8888/rtp/233.18.204.174:5140
+CHC动作电影,http://lysj.aylzline.top:8899/rtp/225.1.2.215:11428
+CHC动作电影,http://iptv.ahhmzn.top:2025/rtp/238.1.79.18:4256
+CHC影迷电影,http://iptv.ahhmzn.top:2025/rtp/238.1.79.17:4248
+CHC影迷电影,http://lysj.aylzline.top:8899/rtp/225.1.2.210:11398
+CCTV风云足球,http://iptv.ahhmzn.top:2025/rtp/238.1.79.57:4592
+CCTV风云足球,http://ymz.stkeyu.top:8303/udp/239.253.43.20:5146
+CCTV风云足球,http://ymz.stkeyu.top:8303/udp/239.253.43.14:5146
+CCTV世界地理,http://ymz.stkeyu.top:8303/udp/239.253.43.24:5146
+CCTV世界地理,http://ymz.stkeyu.top:8303/udp/239.253.43.7:5146
+CCTV世界地理,http://iptv.ahhmzn.top:2025/rtp/238.1.79.60:4616
+广东珠江,http://linlian123.top:4022/udp/239.77.0.1:5146
+文物宝库,http://lysj.aylzline.top:8899/rtp/225.1.2.101:10600
 
 网络电视,#genre#
 
 香港澳门,#genre#
+凤凰资讯,http://e1.woc.iiiya.cn:18888/rtp/239.61.2.183:9086
 
 中国台湾,#genre#
 
@@ -28,6 +64,10 @@
 体育专区,#genre#
 
 电影频道,#genre#
+天津影视,http://60.26.63.238:8000/udp/225.1.1.149:5002
+安徽影视,http://iptv.ahhmzn.top:2025/rtp/238.1.79.42:4448
+安徽影视,http://iptv.ahhmzn.top:2025/rtp/238.1.78.56:6320
+广东影视,http://linlian123.top:4022/udp/239.77.0.217:5146
 
 NewTV频道,#genre#
 
