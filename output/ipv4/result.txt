@@ -1,39 +1,25 @@
 🕘️更新时间,#genre#
-2026-12-18 09:26:06,http://60.163.22.196:8188/udp/233.50.201.196:5140
+2026-12-18 10:15:22,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 
 央视频道,#genre#
-CCTV-3,http://60.163.22.196:8188/udp/233.50.201.196:5140
-CCTV-10,http://180.154.73.87:58888/rtp/233.18.204.76:5140
-CCTV-14,http://180.154.73.87:58888/rtp/233.18.204.80:5140
-CCTV-15,http://180.154.73.87:58888/rtp/233.18.204.81:5140
 
 卫视频道,#genre#
-湖北卫视,http://122.246.150.145:8188/udp/233.50.201.114:5140
-湖南卫视,http://122.246.150.145:8188/udp/233.50.201.103:5140
-湖南卫视,http://180.154.73.87:58888/rtp/233.18.204.227:5140
-北京卫视,http://60.4.28.14:8077/rtp/239.253.92.220:6229
-重庆卫视,http://180.154.73.87:58888/rtp/233.18.204.236:5140
-东方卫视,http://122.246.150.145:8188/udp/233.50.201.125:5140
-东南卫视,http://122.246.150.145:8188/udp/233.50.201.146:5140
-河北卫视,http://180.154.73.87:58888/rtp/233.18.204.103:5140
-河北卫视,http://122.246.150.145:8188/udp/233.50.201.140:5140
-江西卫视,http://180.154.73.87:58888/rtp/233.18.204.95:5140
-新疆卫视,http://180.154.73.87:58888/rtp/233.18.204.220:5140
-青海卫视,http://180.154.73.87:58888/rtp/233.18.204.112:5140
-陕西卫视,http://180.154.73.87:58888/rtp/233.18.204.223:5140
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
 
 儿童专享,#genre#
-浙江少儿,http://122.246.150.145:8188/udp/233.50.201.138:5140
 
 数字电视,#genre#
-CCTV风云足球,http://180.154.73.87:58888/rtp/233.18.204.176:5140
-SiTV生活时尚,http://180.154.73.87:58888/rtp/233.18.204.45:5140
 
 网络电视,#genre#
 
 香港澳门,#genre#
+凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 
 中国台湾,#genre#
+寰宇新闻,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
+台视,http://91.226.96.110:5555/TTV/index.m3u8
 
 明星频道,#genre#
 
@@ -48,6 +34,8 @@ SiTV生活时尚,http://180.154.73.87:58888/rtp/233.18.204.45:5140
 体育专区,#genre#
 
 电影频道,#genre#
+湖南电影,http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
+湖北影视,http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 
 NewTV频道,#genre#
 
