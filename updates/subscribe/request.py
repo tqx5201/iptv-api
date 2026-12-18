@@ -229,6 +229,9 @@ async def get_channels_by_subscribe_urls(
                     if not data_name or not url:
                         continue
                     name = format_channel_name(data_name)
+                    if not _is_url_included(url, include_keywords):
+                        continue
+
                     if normalized_names and name not in normalized_names:
                         if unmatched_logged < unmatched_log_limit:
                             unmatched_writer.write({
