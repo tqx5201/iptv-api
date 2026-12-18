@@ -79,6 +79,7 @@ async def get_channels_by_subscribe_urls(
         pause_wait=None,
         reporter: Reporter | None = None,
 ):
+    include_keywords = config.subscribe_url_include
     owned_reporter = reporter is None
     reporter = reporter or Reporter()
     normalized_names = {format_channel_name(name) for name in (names or []) if name}
