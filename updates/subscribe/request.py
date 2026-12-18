@@ -21,6 +21,14 @@ from utils.tools import (
     disable_urls_in_file,
 )
 
+def _is_url_included(url: str, keywords) -> bool:
+    if not keywords:
+        return True
+    normalized = (url or "").strip().lower()
+    if not normalized:
+        return False
+    return any(keyword in normalized for keyword in keywords)
+
 
 def _channel_item_key(item):
     return (
