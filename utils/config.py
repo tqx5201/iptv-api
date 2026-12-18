@@ -442,6 +442,17 @@ class ConfigManager:
         return self.config.getboolean("Settings", f"open_subscribe", fallback=True)
 
     @property
+    def subscribe_url_include(self):
+        """订阅源地址包含过滤关键字，逗号分隔；为空表示不过滤"""
+        return [
+            keyword.strip().lower()
+            for keyword in self.config.get(
+                "Settings", "subscribe_url_include", fallback=""
+            ).replace("，", ",").split(",")
+            if keyword.strip()
+        ]
+
+    @property
     def open_method(self):
         return {
             "epg": self.open_epg,
