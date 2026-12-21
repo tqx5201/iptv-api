@@ -1,8 +1,8 @@
 name: 'Update schedule'
 
 on:
-  schedule:
-    - cron: '0 22,10 * * *'   # UTC：每天 10:00、22:00，即北京时间 18:00、次日 06:00
+  #schedule:
+    #- cron: '0 22,10 * * *'   # UTC：每天 10:00、22:00，即北京时间 18:00、次日 06:00
   workflow_dispatch:
 
 permissions:
