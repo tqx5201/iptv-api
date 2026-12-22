@@ -1,7 +1,8 @@
 🕘️更新时间,#genre#
-2026-12-22 15:37:11,url
+2026-12-22 15:44:05,http://31.43.191.125:8080/restream/restream/34563
 
 央视频道,#genre#
+CCTV-4,http://31.43.191.125:8080/restream/restream/34563
 
 卫视频道,#genre#
 
@@ -38,3 +39,7 @@ iHOT频道,#genre#
 游戏赛事,#genre#
 
 直播中国,#genre#
+K+,http://31.43.191.125:8080/restream/restream/34669
+SPOTV,http://31.43.191.125:8080/restream/restream/34607
+MU,http://31.43.191.125:8080/restream/restream/34774
+M8,http://31.43.191.125:8080/restream/restream/34775

@@ -1,3 +1,13 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-22 15:37:11
-url
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-22 15:44:05
+http://31.43.191.125:8080/restream/restream/34563
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="央视频道",CCTV-4
+http://31.43.191.125:8080/restream/restream/34563
+#EXTINF:-1 tvg-id="K+" tvg-name="K+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/K+.png" group-title="直播中国",K+
+http://31.43.191.125:8080/restream/restream/34669
+#EXTINF:-1 tvg-id="SPOTV" tvg-name="SPOTV" tvg-logo="https://www.xn--rgv465a.top/tvlogo/SPOTV.png" group-title="直播中国",SPOTV
+http://31.43.191.125:8080/restream/restream/34607
+#EXTINF:-1 tvg-id="MU" tvg-name="MU" tvg-logo="https://www.xn--rgv465a.top/tvlogo/MU.png" group-title="直播中国",MU
+http://31.43.191.125:8080/restream/restream/34774
+#EXTINF:-1 tvg-id="M8" tvg-name="M8" tvg-logo="https://www.xn--rgv465a.top/tvlogo/M8.png" group-title="直播中国",M8
+http://31.43.191.125:8080/restream/restream/34775
