@@ -1,1 +1,1 @@
-{"status":"completed","updated_at":1797612467.2808454,"run_id":"54f607a365c348b4a5daafa7284798ca"}
+{"status":"completed_empty","updated_at":1797924778.9584339,"run_id":"09af3e75646f43dabb3ff9f868c73a9b","reason":"sources_unavailable","message":"未生成频道数据：已配置 1 个订阅地址，但没有获取到频道接口。"}
