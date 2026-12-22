@@ -3,7 +3,9 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-https://github.com/Wind5170/IPTV/raw/0139dd9ece6cabada8079cb60bade1a151c4a1dd/output/zubo_all.txt
+
+https://7259.cloudns.ch/34.txt
+#https://github.com/Wind5170/IPTV/raw/0139dd9ece6cabada8079cb60bade1a151c4a1dd/output/zubo_all.txt
 #https://raw.githubusercontent.com/q1017673817/iptvz/main/zubo_all.txt
 #https://raw.githubusercontent.com/yuhong126/iptv/main/wltv.txt
 
